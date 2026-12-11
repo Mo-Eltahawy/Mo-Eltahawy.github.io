@@ -163,8 +163,9 @@
   @media (prefers-color-scheme: dark){ .rank-badge.top{color:#08130d} }
   .kw{font-weight:600}
   .extras{list-style:none; margin:16px 0 0; padding:14px 0 0; border-top:1px dashed var(--line); display:flex; flex-direction:column; gap:7px}
-  .extras li{display:flex; gap:9px; font-size:14.5px; color:var(--ink-2)}
-  .extras li::before{content:"✓"; color:var(--accent); font-weight:700; flex:0 0 auto}
+  .extras li{position:relative; padding-left:23px; font-size:14.5px; line-height:1.55; color:var(--ink-2)}
+  .extras li::before{content:"✓"; position:absolute; left:0; top:0; color:var(--accent); font-weight:700}
+  .extras .ar{unicode-bidi:isolate}
   .result-media{background:var(--surface-2); display:flex; align-items:center; justify-content:center; padding:14px}
   .result-media figure{margin:0; width:100%}
   .result-media img{border-radius:10px; width:100%; height:auto; border:1px solid var(--line)}
@@ -451,7 +452,8 @@
           <li><span class="rank-badge">Rank 3</span><span class="kw ar" lang="ar" dir="rtl">"5 بناجر تشكيلة رولكس وميرود وديوكا"</span></li>
         </ul>
         <ul class="extras">
-          <li>Cited in Google AI Overviews for <span class="ar" lang="ar" dir="rtl">"7 بناجر عقل فيصل وفكليف وحكم"</span>, and appearing in AI-generated search results</li>
+          <li>Cited in Google AI Overviews for <span class="ar" lang="ar" dir="rtl">"7 بناجر عقل فيصل وفكليف وحكم"</span></li>
+          <li>Appearing in AI-generated search results</li>
           <li>Product images appearing in Google Images</li>
           <li>97 active users in Google Analytics (84 new) — 77 sessions from Google organic</li>
           <li>Domain authority grew from 2 to 7 — domain 3 months old</li>
